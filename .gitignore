@@ -1,0 +1,45 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local virtual environments
+.venv/
+venv/
+env/
+predictive_analytics_venv/
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Generated model artifacts
+/models/
+*.joblib
+
+# Local environment and secrets
+.env
+.env.*
+*.local
+.streamlit/secrets.toml
+
+# Test, coverage, and build output
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# IDE and OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
